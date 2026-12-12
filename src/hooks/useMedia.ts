@@ -12,7 +12,7 @@ export function useMedia(query: string, fallback = false) {
   );
 }
 
-/** True on devices with a precise pointer (mouse / trackpad) — gates hover-only effects. */
-export const useFinePointer = () => useMedia('(hover: hover) and (pointer: fine)');
+/** True on devices that have a mouse or trackpad (`any-pointer: fine` handles touchscreen laptops too). */
+export const useFinePointer = () => useMedia('(any-pointer: fine)');
 export const useReducedMotionPref = () => useMedia('(prefers-reduced-motion: reduce)');
 export const useDesktop = () => useMedia('(min-width: 1024px)');

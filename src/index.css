@@ -117,7 +117,7 @@ body {
 .has-custom-cursor a,
 .has-custom-cursor button,
 .has-custom-cursor [role='button'] {
-  cursor: none;
+  cursor: none !important;
 }
 
 .text-outline {
